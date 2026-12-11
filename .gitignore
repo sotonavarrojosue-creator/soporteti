@@ -1,0 +1,8 @@
+node_modules/
+dist/
+build/
+.venv/
+graphify-out/
+__pycache__/
+*.pyc
+bitacora_ti.json
